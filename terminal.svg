@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <style>
+      @keyframes fadeIn {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0; }
+      }
+      
+      .bg { fill: #050505; stroke: #00ff00; stroke-width: 4; }
+      .header { fill: #1a1a1a; stroke: #00ff00; stroke-width: 4; }
+      .btn-red { fill: #ff5f56; }
+      .btn-yel { fill: #ffbd2e; }
+      .btn-grn { fill: #27c93f; }
+      
+      .text { font-family: 'Consolas', 'Courier New', monospace; font-size: 16px; fill: #00ff00; }
+      .prompt { fill: #00ff00; font-weight: bold; }
+      .cmd { fill: #ffffff; }
+      
+      /* Animation delays */
+      .seq1 { opacity: 0; animation: fadeIn 0.1s forwards; animation-delay: 1s; }
+      .seq2 { opacity: 0; animation: fadeIn 0.1s forwards; animation-delay: 2s; }
+      .seq3 { opacity: 0; animation: fadeIn 0.1s forwards; animation-delay: 3s; }
+      .seq4 { opacity: 0; animation: fadeIn 0.1s forwards; animation-delay: 4.5s; }
+      
+      .cursor { display: inline-block; animation: blink 1s step-end infinite; }
+      
+      .section-title { font-weight: bold; fill: #00ffcc; }
+    </style>
+  </defs>
+
+  <!-- Terminal Background with Green Borders -->
+  <rect width="796" height="596" x="2" y="2" rx="8" class="bg"/>
+  
+  <!-- Terminal Top Bar -->
+  <path d="M 2 10 Q 2 2 10 2 L 790 2 Q 798 2 798 10 L 798 35 L 2 35 Z" class="header"/>
+  <circle cx="25" cy="18" r="6" class="btn-red"/>
+  <circle cx="45" cy="18" r="6" class="btn-yel"/>
+  <circle cx="65" cy="18" r="6" class="btn-grn"/>
+
+  <!-- Content -->
+  <g transform="translate(20, 70)" class="text">
+    <text y="0"><tspan class="prompt">guest@nura:~$</tspan> <tspan class="cmd">whoami</tspan></text>
+    <text y="25" class="seq1">Khamidolla Nurakhmet | AI &amp; Software Engineer</text>
+    
+    <text y="65" class="seq1"><tspan class="prompt">guest@nura:~$</tspan> <tspan class="cmd">cat expertise.json</tspan></text>
+    
+    <g transform="translate(0, 95)" class="seq2">
+      <text y="0" class="section-title">=== AI/ML &amp; Data Science ===</text>
+      <text y="20">Deep Learning, NLP, Computer Vision, Reinforcement Learning</text>
+      <text y="40">PyTorch, TensorFlow, Scikit-learn, OpenCV, Pandas, NumPy,</text>
+      <text y="60">Jupyter, Transformers, CatBoost, XGBoost</text>
+      
+      <text y="95" class="section-title">=== Programming Languages ===</text>
+      <text y="115">Python, C, C++, C#, HolyC, Java, JavaScript, TypeScript, PHP, SQL</text>
+      <text y="135">Swift, Objective-C, Golang, R, Rust, Kotlin</text>
+      
+      <text y="170" class="section-title">=== Web, Mobile &amp; Tools ===</text>
+      <text y="190">React, Node.js, Express.js, FastAPI, Flask, Tailwind CSS</text>
+      <text y="210">Android Studio, iOS App Development, Git, GitHub, VS Code, Docker</text>
+      
+      <text y="245" class="section-title">=== Hardware Engineering ===</text>
+      <text y="265">Raspberry Pi, Arduino, ESP32, STM32 Microcontrollers, FPGA arrays</text>
+    </g>
+    
+    <text y="390" class="seq3"><tspan class="prompt">guest@nura:~$</tspan> <tspan class="cmd">./initialize.sh</tspan></text>
+    <text y="420" class="seq3">waiting for apel</text>
+
+    <!-- Moving cursor at the end -->
+    <text y="460" class="seq4"><tspan class="prompt">guest@nura:~$</tspan> <tspan class="cmd cursor">█</tspan></text>
+  </g>
+</svg>
